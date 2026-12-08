@@ -1,0 +1,6 @@
+path: 'C:/Users/joseg/luxacion de codo/Datasets/codo_pose'
+train: images/train
+val: images/val
+names:
+  0: Biomodelo
+kpt_shape: [5, 3]
